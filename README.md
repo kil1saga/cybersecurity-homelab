@@ -17,3 +17,13 @@ I connected both VMs to a VirtualBox internal network called `CyberLab` and assi
 | Metasploitable 2 | `192.168.100.20` | Ping source and HTTP server |
 
 I captured traffic on Kali’s `eth0` interface. The frame numbers in each write-up refer to that lab’s capture. I’ve included selected screenshots alongside the analysis.
+
+<details>
+<summary><strong><ins>Baseline VirtualBox Settings For Both Virtual Machines</ins></strong></summary>
+  
+| OS | Evidence |
+|:---|:---:|
+| Kali 2026.1 | <a href="Lab 01 - Clean Baseline kali.png"><img src="Lab 01 - Clean Baseline kali.png" width="500" alt="Kali Linux baseline configuration"></a> |
+| Metasploitable 2 | <a href="Lab 01 - Clean Baseline msf.png"><img src="Lab 01 - Clean Baseline msf.png" width="500" alt="Metasploitable 2 baseline configuration"></a> |
+
+</details>
