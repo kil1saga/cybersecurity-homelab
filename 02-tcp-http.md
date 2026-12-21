@@ -1,4 +1,4 @@
-[All labs](../README.md)
+[All labs](README.md)
 
 # 02 · How much data did the web server send?
 
@@ -14,7 +14,7 @@ curl -i http://192.168.100.20/
 
 I initially expected both ends to use port 80. Frame 1 showed that Kali chose temporary port **55986**. The server replied from port **80** to that same client port.
 
-![Wireshark showing the TCP handshake, GET request, HTTP response and connection closure](../evidence/tcp-http.webp)
+![Wireshark showing the TCP handshake, GET request, HTTP response and connection closure](tcp-http.webp)
 
 ## Following the connection
 

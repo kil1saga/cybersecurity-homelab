@@ -1,4 +1,4 @@
-[All labs](../README.md)
+[All labs](README.md)
 
 # 01 · What happens before the first ping?
 
@@ -17,7 +17,7 @@ ping -c 4 192.168.100.10
 
 The entry showed `<incomplete>` after deletion. All four pings received replies. The first took 4.56 ms and the next three took less than 1 ms each.
 
-![Metasploitable terminal showing the ARP entry before and after deletion and four successful pings](../evidence/ping.png)
+![Metasploitable terminal showing the ARP entry before and after deletion and four successful pings](ping.png)
 
 ## What the capture showed
 
@@ -27,7 +27,7 @@ The entry showed `<incomplete>` after deletion. All four pings received replies.
 | 15–22 | Four ICMP Echo Requests each received a matching Echo Reply. |
 | 23–24 | Kali sent an ARP request directly to Metasploitable, which replied. |
 
-![Wireshark showing the initial broadcast, four ICMP exchanges and the later unicast ARP exchange](../evidence/arp-icmp.webp)
+![Wireshark showing the initial broadcast, four ICMP exchanges and the later unicast ARP exchange](arp-icmp.webp)
 
 ## What changed my understanding
 

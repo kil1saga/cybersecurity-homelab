@@ -4,8 +4,8 @@ I built a two-machine lab in VirtualBox to practise reading packet captures. I s
 
 | Investigation | What I found |
 |---|---|
-| [01 · ARP and ICMP](labs/01-arp-icmp.md) | After I cleared a cached address, I saw a broadcast ARP request before the first ping. Later, the other machine sent a unicast ARP request. |
-| [02 · TCP and HTTP](labs/02-tcp-http.md) | I used TCP acknowledgements to account for 1,086 bytes of response data across two segments. |
+| [01 · ARP and ICMP](01-arp-icmp.md) | After I cleared a cached address, I saw a broadcast ARP request before the first ping. Later, the other machine sent a unicast ARP request. |
+| [02 · TCP and HTTP](02-tcp-http.md) | I used TCP acknowledgements to account for 1,086 bytes of response data across two segments. |
 
 ## Lab setup
 
